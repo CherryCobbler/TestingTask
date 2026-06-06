@@ -1,0 +1,21 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+.vs/
+
+## Node.js / React
+node_modules/
+dist/
+*.log
+.env.local
+.env.*.local
+
+## Общее
+*.swp
+*.cache
